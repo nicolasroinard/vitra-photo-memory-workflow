@@ -37,42 +37,38 @@ Optional. Mentioned conceptually only in public demo.
 
 ### Public Subset (This Repository)
 
-This repo contains the **public-safe educational demonstration** of VITRA:
+This repository contains a public-safe educational demonstration of VITRA:
 - Architecture documentation
-- Privacy & security principles
+- Privacy and security principles
 - Human-in-the-loop design patterns
 - Fictional 12-panel storyboard walkthrough
-- Layer-by-layer technical explanations
+- Layer-by-layer conceptual explanations
 
-**Use case**: Understanding how privacy-first photo memory workflows are designed.
+It is intended to show how a privacy-first photo memory workflow can be designed, not to expose the private operational system.
 
-### Full Implementation (Internal)
+### Internal Work
 
-A **complete production implementation** of VITRA exists with:
-- ✅ Layer 0 — Photo Organization (complete)
-- ✅ Layer 1 — Batch Preparation (complete, multi-stage lotissement)
-- ✅ Layer 2 — Memory Analysis (complete, E1-E2-E3-E4 pipeline)
-- ✅ Layer 3 — Memory Consolidation (complete)
+VITRA also has an internal working implementation used for private experimentation and local workflow development.
 
-**Why separate?**
-- Public repo focuses on architecture & principles (open source friendly)
-- Internal implementation is operationally sensitive (personal memory data handling)
-- Allows educational sharing without exposing production infrastructure
+The internal work is not published here because it may include:
+- local execution details;
+- personal media handling constraints;
+- private validation notes;
+- environment-specific tooling;
+- operational artifacts that are not suitable for a public demo.
+
+This public repository focuses on the architecture, boundaries, privacy doctrine, and fictional demonstration.
 
 ### For Recruiters
 
-**This repo demonstrates:**
-✅ Architecture thinking (4-layer separation)
-✅ Privacy-first design philosophy
-✅ Non-destructive workflow principles
-✅ Human-in-the-loop validation
-✅ Technical communication & documentation
+This repository demonstrates:
+- architecture thinking;
+- privacy-first design;
+- non-destructive workflow principles;
+- human-in-the-loop validation;
+- technical communication and public-safe documentation.
 
-**The full codebase shows:**
-✅ Production implementation of above patterns
-✅ Batch processing algorithms
-✅ Memory analysis pipeline
-✅ Data handling at scale
+The private implementation work supports the ideas shown here, but this repository should be read as a public-safe portfolio demonstration, not as a production product.
 
 ---
 
